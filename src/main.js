@@ -1,0 +1,1 @@
+import { createApp } from 'vue'\nimport Antd from 'ant-design-vue'\nimport 'ant-design-vue/dist/reset.css'\nimport './style.css'\nimport App from './App.vue'\ncreateApp(App).use(Antd).mount('#app')\n
