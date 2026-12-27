@@ -1,0 +1,1 @@
+# Error to Rule · Vue 3 + Ant Design Vue\n\n## 本地运行\n需要 Node.js 18+。\n\n```bash\nnpm install\nnpm run dev\n```\n\n生产构建：`npm run build`。\n\n## 数据迁移\n网页在当前浏览器使用 IndexedDB 自动保存。顶部“导出 JSON”会备份工单、规则、待办、设置及重点案例（含图片）；在新浏览器打开网页后选择“导入 JSON”即可恢复。支持完整恢复与合并导入。首次启动会尝试迁移旧版 localStorage 的 `error-to-rule-v2` / `error-to-rule-v1`。\n\n**注意：** 浏览器本地存储不会自动跨浏览器同步。请将导出的 JSON 文件另存到电脑或云盘并定期备份。\n
